@@ -20,6 +20,7 @@ int main() {
 
     cout << "\nMorse Code Translation:\n";
 
+    // Translatng each character
     for (int i = 0; message[i] != '\0'; i++) {
         char ch = message[i];
 
