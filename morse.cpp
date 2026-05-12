@@ -14,6 +14,7 @@ int main() {
 
     char message[100];
 
+    // Entering messege
     cout << "Enter a message in english (A-Z characters only): ";
     cin.getline(message, 100);
 
